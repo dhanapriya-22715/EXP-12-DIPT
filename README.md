@@ -175,7 +175,10 @@ plt.show()
 <img width="655" height="412" alt="image" src="https://github.com/user-attachments/assets/6f84b22d-93f9-4b09-a75a-eae916fdbdb4" />
 <img width="587" height="408" alt="image" src="https://github.com/user-attachments/assets/20752b85-e41f-4cd4-9dee-5bf8a6014cf8" />
 <img width="777" height="412" alt="image" src="https://github.com/user-attachments/assets/bf98ae12-5550-4fa5-89da-8450e85d6328" />
-<img width="792" height="375" alt="image" src="https://github.com/user-attachments/assets/c7864077-3471-41e0-a803-c12162dc1ed6" />
+<img width="791" height="338" alt="image" src="https://github.com/user-attachments/assets/b10b9f41-8828-443a-9e18-2c8035be1f94" />
+
+
+
 ## Result:
 Thus to implement core computer vision tasks using OpenCV and Python in Jupyter Notebook was verified successfully.
 
